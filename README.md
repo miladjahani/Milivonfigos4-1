@@ -1,3 +1,5 @@
+> **English:** the English documentation for this project lives in [milios1](https://github.com/miladjahani/milios1).
+
 # MiliconfigOS v4.0
 
 پنل مدیریت و تولید پیکربندی اشتراک بر پایه Cloudflare Workers با رابط فارسی/راست‌چین، مدیریت کاربر محدود به ۵ حساب عادی، تنظیمات DNS، ساخت اشتراک چندفرمتی و بررسی سلامت Endpoint.
